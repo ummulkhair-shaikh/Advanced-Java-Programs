@@ -1,0 +1,15 @@
+import java.awt.*;
+import java.Applet.*;
+/*<applet code="s" height=400 width=400>
+</applet>*/
+
+public class s extends Applet
+{
+    public void paint(Graphics g)
+    {
+    g.drawOval(100,50,100,100);
+    g.drawOval(120,80,20,20);
+    g.drawOval(160,80,20,20);
+    g.drawArc(140,110,20,20,180,180);
+}
+}
